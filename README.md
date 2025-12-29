@@ -28,44 +28,6 @@ With ~4 years of experience, my work spans:
 
 ---
 
-## 🚀 Experience Highlights
-
-### **Software Engineer II — Fleek** *(Mar 2025 – Aug 2025)*
-
-* Built **ratings & reviews** end-to-end, improving activation from **0.6% → 1%**
-* Launched **in-app review flows** for both **Play Store** and **App Store**
-* Reduced marketing effort **7×** using **multi-lingual sale banners**
-* **Tech**: TypeScript, GraphQL, React Native, Expo
-
----
-
-### **Full Stack Engineer — Volopay** *(Aug 2024 – Mar 2025)*
-
-* Launched **mobile and web apps** across **5 markets**
-* Stabilized production by fixing high-impact bugs for top users
-* Migrated frontend from **CRA → Vite**
-  → **10× faster builds**, **5× smaller bundles**
-* Automated **iOS deployments** using cocoa-patch / patch-package
-* **Tech**: TypeScript, React, React Native, Rails
-
----
-
-### **Junior Full Stack Engineer — Volopay** *(Aug 2022 – Jul 2024)*
-
-* Built **Volopay 2.0** from scratch — backend, web, and mobile
-* Maintained and extended the existing platform
-* Shipped **Payroll** in under **one week**
-* **Tech**: TypeScript, React, Vue, Rails
-
----
-
-### **SWE Intern — Vimeo** *(Dec 2021 – Jun 2022)*
-
-* Worked on **LiveLater**
-* **Tech**: TypeScript, React, Rails, RSpec, React Testing Library
-
----
-
 ## 🛠 Tech Stack
 
 **Languages**
@@ -88,11 +50,9 @@ Cursor · MCP
 
 When I’m not shipping code, I like to:
 
-* **Think in systems** — productivity, tooling, and UX problems fascinate me
-* **Build side projects** that reduce noise or automate boring workflows
-* **Explore ideas across disciplines** (tech, economics, product, design)
-* **Travel** and reset context — new environments help me think better
-* Occasionally go down deep rabbit holes… and come back with cleaner abstractions
+**Travel**: Exploring new places and collecting experiences along the way.
+**Video Games**: Enjoy diving into worlds with challenging gameplay and rich stories.
+**Movies & Pop Culture**: Keeping up with the latest, whether it’s an indie film or the newest blockbuster.
 
 ---
 
